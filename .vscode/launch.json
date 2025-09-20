@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:exploring_vapor}",
+            "name": "Debug exploring_vapor",
+            "program": "${workspaceFolder:exploring_vapor}/.build/debug/exploring_vapor",
+            "preLaunchTask": "swift: Build Debug exploring_vapor"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:exploring_vapor}",
+            "name": "Release exploring_vapor",
+            "program": "${workspaceFolder:exploring_vapor}/.build/release/exploring_vapor",
+            "preLaunchTask": "swift: Build Release exploring_vapor"
+        }
+    ]
+}
